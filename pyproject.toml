@@ -1,0 +1,7 @@
+[project]
+name = "cityflo-trips-mcp"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.2",
+]
